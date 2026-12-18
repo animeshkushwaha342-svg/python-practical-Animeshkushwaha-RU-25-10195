@@ -3,7 +3,6 @@
 # Unit: 1  |  Question: 1.1  (Menu-Driven Number Theory & Pattern Suite)
 
 def get_int(prompt):
-    """Read an integer with explicit type casting and validation."""
     while True:
         try:
             return int(input(prompt))
